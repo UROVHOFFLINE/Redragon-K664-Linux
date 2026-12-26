@@ -1,0 +1,1791 @@
+{
+  "model": "K664-RGB-PRO K664WBP-RGB-PRO Keyboard",
+  "source": "Redragon_K664-Software.exe / Dev/kb/KB.ini",
+  "installer_sha256": "077a79be1b5182f86af21bef482bd84805b7ce3e263d13060420d272f5e76513",
+  "caveats": [
+    "IDs are shared across models. USB presence does not prove pairing.",
+    "Key indices and LED options are application data. Do not use as commands or assume physical LED order.",
+    "Both USB IDs and all four report descriptors observed on Linux. Report sizes exclude report ID."
+  ],
+  "usb_ids": {
+    "wired": "258a:010c",
+    "receiver": "3554:fa09"
+  },
+  "receiver_interfaces": [
+    {
+      "role": "keyboard",
+      "descriptor_sha256": "cf89ff9426675406e81713358824758754684983211a8d2956047f49f44bf131",
+      "descriptor_hex": "05010906a101050719e029e715002501750195088102950175088101050819012905950575019102950175039101050719002aff0026ff0075089505810005ff090395018102c0",
+      "vendor_reports": []
+    },
+    {
+      "role": "vendor",
+      "descriptor_sha256": "e735d480d006c3c73534f2aa0fbf1bfafa687aa763c75beab220411375dba036",
+      "descriptor_hex": "0602ff0902a1018513150026ff00750895130902810009029100c0050c0901a101850526140519002a1405751095018100c005010980a1018503198129832501950375018102950175058101c005010906a1018504050725011900299f95a075018102c005010902a10185070901a1000509190129051500250195057501810295017503810105010930093116018026ff7f75109502810609381581257f750895018106050c0a3802950175088106c0c00604ff0902a10185060902150026ff0075089507b102c0",
+      "vendor_reports": [
+        {
+          "report_id": "0x13",
+          "type": "input",
+          "payload_bytes": 19
+        },
+        {
+          "report_id": "0x13",
+          "type": "output",
+          "payload_bytes": 19
+        },
+        {
+          "report_id": "0x6",
+          "type": "feature",
+          "payload_bytes": 7
+        }
+      ]
+    }
+  ],
+  "options": {
+    "Fw": "24",
+    "CRC": "1",
+    "LayerNum": "4",
+    "SleepTime": "180",
+    "Light": "0,1,2,3,4",
+    "Speed": "0,1,2,3,4",
+    "DefLedIndex": "10",
+    "LedMask": "0x22000"
+  },
+  "led_options_columns": [
+    "hw",
+    "effect",
+    "speed",
+    "light",
+    "direct",
+    "random",
+    "color"
+  ],
+  "led_options": {
+    "LedOpt1": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt2": [
+      2,
+      3,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt3": [
+      3,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "LedOpt4": [
+      4,
+      19,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt5": [
+      5,
+      15,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt6": [
+      6,
+      13,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt7": [
+      7,
+      20,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt8": [
+      8,
+      16,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt9": [
+      9,
+      18,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt10": [
+      10,
+      5,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt11": [
+      11,
+      7,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt12": [
+      12,
+      17,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt13": [
+      13,
+      12,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt14": [
+      14,
+      8,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt15": [
+      15,
+      28,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "LedOpt16": [
+      16,
+      30,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "LedOpt17": [
+      17,
+      14,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "LedOpt18": [
+      18,
+      29,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "LedOpt19": [
+      21,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "LedOpt20": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "keys": [
+    {
+      "id": "K1",
+      "label": "Esc",
+      "ui_rectangle": [
+        37,
+        33,
+        64,
+        63
+      ],
+      "raw_fields": [
+        2,
+        27,
+        0
+      ],
+      "index": 0
+    },
+    {
+      "id": "K2",
+      "label": "F1",
+      "ui_rectangle": [
+        112,
+        33,
+        139,
+        63
+      ],
+      "raw_fields": [
+        2,
+        112,
+        0
+      ],
+      "index": 12
+    },
+    {
+      "id": "K3",
+      "label": "F2",
+      "ui_rectangle": [
+        150,
+        33,
+        177,
+        63
+      ],
+      "raw_fields": [
+        2,
+        113,
+        0
+      ],
+      "index": 18
+    },
+    {
+      "id": "K4",
+      "label": "F3",
+      "ui_rectangle": [
+        188,
+        33,
+        215,
+        63
+      ],
+      "raw_fields": [
+        2,
+        114,
+        0
+      ],
+      "index": 24
+    },
+    {
+      "id": "K5",
+      "label": "F4",
+      "ui_rectangle": [
+        225,
+        33,
+        252,
+        63
+      ],
+      "raw_fields": [
+        2,
+        115,
+        0
+      ],
+      "index": 30
+    },
+    {
+      "id": "K6",
+      "label": "F5",
+      "ui_rectangle": [
+        281,
+        33,
+        308,
+        63
+      ],
+      "raw_fields": [
+        2,
+        116,
+        0
+      ],
+      "index": 36
+    },
+    {
+      "id": "K7",
+      "label": "F6",
+      "ui_rectangle": [
+        319,
+        33,
+        346,
+        63
+      ],
+      "raw_fields": [
+        2,
+        117,
+        0
+      ],
+      "index": 42
+    },
+    {
+      "id": "K8",
+      "label": "F7",
+      "ui_rectangle": [
+        357,
+        33,
+        384,
+        63
+      ],
+      "raw_fields": [
+        2,
+        118,
+        0
+      ],
+      "index": 48
+    },
+    {
+      "id": "K9",
+      "label": "F8",
+      "ui_rectangle": [
+        394,
+        33,
+        421,
+        63
+      ],
+      "raw_fields": [
+        2,
+        119,
+        0
+      ],
+      "index": 54
+    },
+    {
+      "id": "K10",
+      "label": "F9",
+      "ui_rectangle": [
+        451,
+        33,
+        478,
+        63
+      ],
+      "raw_fields": [
+        2,
+        120,
+        0
+      ],
+      "index": 60
+    },
+    {
+      "id": "K11",
+      "label": "F10",
+      "ui_rectangle": [
+        488,
+        33,
+        515,
+        63
+      ],
+      "raw_fields": [
+        2,
+        121,
+        0
+      ],
+      "index": 66
+    },
+    {
+      "id": "K12",
+      "label": "F11",
+      "ui_rectangle": [
+        526,
+        33,
+        553,
+        63
+      ],
+      "raw_fields": [
+        2,
+        122,
+        0
+      ],
+      "index": 72
+    },
+    {
+      "id": "K13",
+      "label": "F12",
+      "ui_rectangle": [
+        563,
+        33,
+        590,
+        63
+      ],
+      "raw_fields": [
+        2,
+        123,
+        0
+      ],
+      "index": 78
+    },
+    {
+      "id": "K14",
+      "label": "PrtSc",
+      "ui_rectangle": [
+        617,
+        33,
+        644,
+        63
+      ],
+      "raw_fields": [
+        2,
+        44,
+        0
+      ],
+      "index": 90
+    },
+    {
+      "id": "K15",
+      "label": "Num-",
+      "ui_rectangle": [
+        655,
+        33,
+        682,
+        63
+      ],
+      "raw_fields": [
+        2,
+        109,
+        0
+      ],
+      "index": 96
+    },
+    {
+      "id": "K16",
+      "label": "Num+",
+      "ui_rectangle": [
+        692,
+        33,
+        719,
+        63
+      ],
+      "raw_fields": [
+        2,
+        107,
+        0
+      ],
+      "index": 102
+    },
+    {
+      "id": "K17",
+      "label": "`",
+      "ui_rectangle": [
+        37,
+        77,
+        64,
+        107
+      ],
+      "raw_fields": [
+        2,
+        192,
+        0
+      ],
+      "index": 1
+    },
+    {
+      "id": "K18",
+      "label": "1",
+      "ui_rectangle": [
+        74,
+        77,
+        101,
+        107
+      ],
+      "raw_fields": [
+        2,
+        49,
+        0
+      ],
+      "index": 7
+    },
+    {
+      "id": "K19",
+      "label": "2",
+      "ui_rectangle": [
+        112,
+        77,
+        139,
+        107
+      ],
+      "raw_fields": [
+        2,
+        50,
+        0
+      ],
+      "index": 13
+    },
+    {
+      "id": "K20",
+      "label": "3",
+      "ui_rectangle": [
+        149,
+        77,
+        176,
+        107
+      ],
+      "raw_fields": [
+        2,
+        51,
+        0
+      ],
+      "index": 19
+    },
+    {
+      "id": "K21",
+      "label": "4",
+      "ui_rectangle": [
+        187,
+        77,
+        214,
+        107
+      ],
+      "raw_fields": [
+        2,
+        52,
+        0
+      ],
+      "index": 25
+    },
+    {
+      "id": "K22",
+      "label": "5",
+      "ui_rectangle": [
+        224,
+        77,
+        251,
+        107
+      ],
+      "raw_fields": [
+        2,
+        53,
+        0
+      ],
+      "index": 31
+    },
+    {
+      "id": "K23",
+      "label": "6",
+      "ui_rectangle": [
+        262,
+        77,
+        289,
+        107
+      ],
+      "raw_fields": [
+        2,
+        54,
+        0
+      ],
+      "index": 37
+    },
+    {
+      "id": "K24",
+      "label": "7",
+      "ui_rectangle": [
+        300,
+        77,
+        327,
+        107
+      ],
+      "raw_fields": [
+        2,
+        55,
+        0
+      ],
+      "index": 43
+    },
+    {
+      "id": "K25",
+      "label": "8",
+      "ui_rectangle": [
+        338,
+        77,
+        365,
+        107
+      ],
+      "raw_fields": [
+        2,
+        56,
+        0
+      ],
+      "index": 49
+    },
+    {
+      "id": "K26",
+      "label": "9",
+      "ui_rectangle": [
+        375,
+        77,
+        402,
+        107
+      ],
+      "raw_fields": [
+        2,
+        57,
+        0
+      ],
+      "index": 55
+    },
+    {
+      "id": "K27",
+      "label": "0",
+      "ui_rectangle": [
+        413,
+        77,
+        440,
+        107
+      ],
+      "raw_fields": [
+        2,
+        48,
+        0
+      ],
+      "index": 61
+    },
+    {
+      "id": "K28",
+      "label": "-",
+      "ui_rectangle": [
+        450,
+        77,
+        477,
+        107
+      ],
+      "raw_fields": [
+        2,
+        189,
+        0
+      ],
+      "index": 67
+    },
+    {
+      "id": "K29",
+      "label": "=",
+      "ui_rectangle": [
+        488,
+        77,
+        515,
+        107
+      ],
+      "raw_fields": [
+        2,
+        187,
+        0
+      ],
+      "index": 73
+    },
+    {
+      "id": "K30",
+      "label": "Backspace",
+      "ui_rectangle": [
+        526,
+        77,
+        590,
+        107
+      ],
+      "raw_fields": [
+        2,
+        8,
+        0
+      ],
+      "index": 79
+    },
+    {
+      "id": "K31",
+      "label": "NumLock",
+      "ui_rectangle": [
+        617,
+        77,
+        644,
+        107
+      ],
+      "raw_fields": [
+        2,
+        144,
+        0
+      ],
+      "index": 91
+    },
+    {
+      "id": "K32",
+      "label": "Num /",
+      "ui_rectangle": [
+        655,
+        77,
+        682,
+        107
+      ],
+      "raw_fields": [
+        2,
+        111,
+        0
+      ],
+      "index": 97
+    },
+    {
+      "id": "K33",
+      "label": "Num*",
+      "ui_rectangle": [
+        693,
+        77,
+        720,
+        107
+      ],
+      "raw_fields": [
+        2,
+        106,
+        0
+      ],
+      "index": 103
+    },
+    {
+      "id": "K34",
+      "label": "Tab",
+      "ui_rectangle": [
+        37,
+        115,
+        82,
+        145
+      ],
+      "raw_fields": [
+        2,
+        9,
+        0
+      ],
+      "index": 2
+    },
+    {
+      "id": "K35",
+      "label": "Q",
+      "ui_rectangle": [
+        94,
+        115,
+        121,
+        145
+      ],
+      "raw_fields": [
+        2,
+        81,
+        0
+      ],
+      "index": 8
+    },
+    {
+      "id": "K36",
+      "label": "W",
+      "ui_rectangle": [
+        131,
+        115,
+        158,
+        145
+      ],
+      "raw_fields": [
+        2,
+        87,
+        0
+      ],
+      "index": 14
+    },
+    {
+      "id": "K37",
+      "label": "E",
+      "ui_rectangle": [
+        169,
+        115,
+        196,
+        145
+      ],
+      "raw_fields": [
+        2,
+        69,
+        0
+      ],
+      "index": 20
+    },
+    {
+      "id": "K38",
+      "label": "R",
+      "ui_rectangle": [
+        206,
+        115,
+        233,
+        145
+      ],
+      "raw_fields": [
+        2,
+        82,
+        0
+      ],
+      "index": 26
+    },
+    {
+      "id": "K39",
+      "label": "T",
+      "ui_rectangle": [
+        244,
+        115,
+        271,
+        145
+      ],
+      "raw_fields": [
+        2,
+        84,
+        0
+      ],
+      "index": 32
+    },
+    {
+      "id": "K40",
+      "label": "Y",
+      "ui_rectangle": [
+        281,
+        115,
+        308,
+        145
+      ],
+      "raw_fields": [
+        2,
+        89,
+        0
+      ],
+      "index": 38
+    },
+    {
+      "id": "K41",
+      "label": "U",
+      "ui_rectangle": [
+        319,
+        115,
+        346,
+        145
+      ],
+      "raw_fields": [
+        2,
+        85,
+        0
+      ],
+      "index": 44
+    },
+    {
+      "id": "K42",
+      "label": "I",
+      "ui_rectangle": [
+        356,
+        115,
+        383,
+        145
+      ],
+      "raw_fields": [
+        2,
+        73,
+        0
+      ],
+      "index": 50
+    },
+    {
+      "id": "K43",
+      "label": "O",
+      "ui_rectangle": [
+        394,
+        115,
+        421,
+        145
+      ],
+      "raw_fields": [
+        2,
+        79,
+        0
+      ],
+      "index": 56
+    },
+    {
+      "id": "K44",
+      "label": "P",
+      "ui_rectangle": [
+        432,
+        115,
+        459,
+        145
+      ],
+      "raw_fields": [
+        2,
+        80,
+        0
+      ],
+      "index": 62
+    },
+    {
+      "id": "K45",
+      "label": "[",
+      "ui_rectangle": [
+        469,
+        115,
+        496,
+        145
+      ],
+      "raw_fields": [
+        2,
+        219,
+        0
+      ],
+      "index": 68
+    },
+    {
+      "id": "K46",
+      "label": "]",
+      "ui_rectangle": [
+        507,
+        115,
+        534,
+        145
+      ],
+      "raw_fields": [
+        2,
+        221,
+        0
+      ],
+      "index": 74
+    },
+    {
+      "id": "K47",
+      "label": "\\",
+      "ui_rectangle": [
+        545,
+        115,
+        590,
+        145
+      ],
+      "raw_fields": [
+        2,
+        220,
+        0
+      ],
+      "index": 80
+    },
+    {
+      "id": "K48",
+      "label": "Num7",
+      "ui_rectangle": [
+        617,
+        115,
+        644,
+        145
+      ],
+      "raw_fields": [
+        2,
+        103,
+        0
+      ],
+      "index": 92
+    },
+    {
+      "id": "K49",
+      "label": "Num8",
+      "ui_rectangle": [
+        654,
+        115,
+        681,
+        145
+      ],
+      "raw_fields": [
+        2,
+        104,
+        0
+      ],
+      "index": 98
+    },
+    {
+      "id": "K50",
+      "label": "Num9",
+      "ui_rectangle": [
+        692,
+        115,
+        719,
+        145
+      ],
+      "raw_fields": [
+        2,
+        105,
+        0
+      ],
+      "index": 104
+    },
+    {
+      "id": "K51",
+      "label": "Num4",
+      "ui_rectangle": [
+        617,
+        152,
+        644,
+        182
+      ],
+      "raw_fields": [
+        2,
+        100,
+        0
+      ],
+      "index": 93
+    },
+    {
+      "id": "K52",
+      "label": "Num5",
+      "ui_rectangle": [
+        654,
+        152,
+        681,
+        182
+      ],
+      "raw_fields": [
+        2,
+        101,
+        0
+      ],
+      "index": 99
+    },
+    {
+      "id": "K53",
+      "label": "Num6",
+      "ui_rectangle": [
+        692,
+        152,
+        719,
+        182
+      ],
+      "raw_fields": [
+        2,
+        102,
+        0
+      ],
+      "index": 105
+    },
+    {
+      "id": "K54",
+      "label": "CapsLock",
+      "ui_rectangle": [
+        37,
+        152,
+        92,
+        182
+      ],
+      "raw_fields": [
+        2,
+        20,
+        0
+      ],
+      "index": 3
+    },
+    {
+      "id": "K55",
+      "label": "A",
+      "ui_rectangle": [
+        102,
+        152,
+        129,
+        182
+      ],
+      "raw_fields": [
+        2,
+        65,
+        0
+      ],
+      "index": 9
+    },
+    {
+      "id": "K56",
+      "label": "S",
+      "ui_rectangle": [
+        140,
+        152,
+        167,
+        182
+      ],
+      "raw_fields": [
+        2,
+        83,
+        0
+      ],
+      "index": 15
+    },
+    {
+      "id": "K57",
+      "label": "D",
+      "ui_rectangle": [
+        177,
+        152,
+        204,
+        182
+      ],
+      "raw_fields": [
+        2,
+        68,
+        0
+      ],
+      "index": 21
+    },
+    {
+      "id": "K58",
+      "label": "F",
+      "ui_rectangle": [
+        215,
+        152,
+        242,
+        182
+      ],
+      "raw_fields": [
+        2,
+        70,
+        0
+      ],
+      "index": 27
+    },
+    {
+      "id": "K59",
+      "label": "G",
+      "ui_rectangle": [
+        253,
+        152,
+        280,
+        182
+      ],
+      "raw_fields": [
+        2,
+        71,
+        0
+      ],
+      "index": 33
+    },
+    {
+      "id": "K60",
+      "label": "H",
+      "ui_rectangle": [
+        290,
+        152,
+        317,
+        182
+      ],
+      "raw_fields": [
+        2,
+        72,
+        0
+      ],
+      "index": 39
+    },
+    {
+      "id": "K61",
+      "label": "J",
+      "ui_rectangle": [
+        328,
+        152,
+        355,
+        182
+      ],
+      "raw_fields": [
+        2,
+        74,
+        0
+      ],
+      "index": 45
+    },
+    {
+      "id": "K62",
+      "label": "K",
+      "ui_rectangle": [
+        366,
+        152,
+        393,
+        182
+      ],
+      "raw_fields": [
+        2,
+        75,
+        0
+      ],
+      "index": 51
+    },
+    {
+      "id": "K63",
+      "label": "L",
+      "ui_rectangle": [
+        403,
+        152,
+        430,
+        182
+      ],
+      "raw_fields": [
+        2,
+        76,
+        0
+      ],
+      "index": 57
+    },
+    {
+      "id": "K64",
+      "label": ";",
+      "ui_rectangle": [
+        441,
+        152,
+        468,
+        182
+      ],
+      "raw_fields": [
+        2,
+        186,
+        0
+      ],
+      "index": 63
+    },
+    {
+      "id": "K65",
+      "label": "'",
+      "ui_rectangle": [
+        479,
+        152,
+        506,
+        182
+      ],
+      "raw_fields": [
+        2,
+        222,
+        0
+      ],
+      "index": 69
+    },
+    {
+      "id": "K66",
+      "label": "Enter",
+      "ui_rectangle": [
+        516,
+        152,
+        590,
+        182
+      ],
+      "raw_fields": [
+        2,
+        13,
+        0
+      ],
+      "index": 81
+    },
+    {
+      "id": "K67",
+      "label": "Num1",
+      "ui_rectangle": [
+        617,
+        190,
+        644,
+        220
+      ],
+      "raw_fields": [
+        2,
+        97,
+        0
+      ],
+      "index": 94
+    },
+    {
+      "id": "K68",
+      "label": "Num2",
+      "ui_rectangle": [
+        655,
+        190,
+        682,
+        220
+      ],
+      "raw_fields": [
+        2,
+        98,
+        0
+      ],
+      "index": 100
+    },
+    {
+      "id": "K69",
+      "label": "LShift",
+      "ui_rectangle": [
+        37,
+        190,
+        111,
+        220
+      ],
+      "raw_fields": [
+        2,
+        160,
+        0
+      ],
+      "index": 4
+    },
+    {
+      "id": "K70",
+      "label": "Z",
+      "ui_rectangle": [
+        121,
+        190,
+        148,
+        220
+      ],
+      "raw_fields": [
+        2,
+        90,
+        0
+      ],
+      "index": 10
+    },
+    {
+      "id": "K71",
+      "label": "X",
+      "ui_rectangle": [
+        159,
+        190,
+        186,
+        220
+      ],
+      "raw_fields": [
+        2,
+        88,
+        0
+      ],
+      "index": 16
+    },
+    {
+      "id": "K72",
+      "label": "C",
+      "ui_rectangle": [
+        197,
+        190,
+        224,
+        220
+      ],
+      "raw_fields": [
+        2,
+        67,
+        0
+      ],
+      "index": 22
+    },
+    {
+      "id": "K73",
+      "label": "V",
+      "ui_rectangle": [
+        234,
+        190,
+        261,
+        220
+      ],
+      "raw_fields": [
+        2,
+        86,
+        0
+      ],
+      "index": 28
+    },
+    {
+      "id": "K74",
+      "label": "B",
+      "ui_rectangle": [
+        272,
+        190,
+        299,
+        220
+      ],
+      "raw_fields": [
+        2,
+        66,
+        0
+      ],
+      "index": 34
+    },
+    {
+      "id": "K75",
+      "label": "N",
+      "ui_rectangle": [
+        309,
+        190,
+        336,
+        220
+      ],
+      "raw_fields": [
+        2,
+        78,
+        0
+      ],
+      "index": 40
+    },
+    {
+      "id": "K76",
+      "label": "M",
+      "ui_rectangle": [
+        347,
+        190,
+        374,
+        220
+      ],
+      "raw_fields": [
+        2,
+        77,
+        0
+      ],
+      "index": 46
+    },
+    {
+      "id": "K77",
+      "label": ",",
+      "ui_rectangle": [
+        385,
+        190,
+        412,
+        220
+      ],
+      "raw_fields": [
+        2,
+        188,
+        0
+      ],
+      "index": 52
+    },
+    {
+      "id": "K78",
+      "label": ".",
+      "ui_rectangle": [
+        422,
+        190,
+        449,
+        220
+      ],
+      "raw_fields": [
+        2,
+        190,
+        0
+      ],
+      "index": 58
+    },
+    {
+      "id": "K79",
+      "label": "/",
+      "ui_rectangle": [
+        460,
+        190,
+        487,
+        220
+      ],
+      "raw_fields": [
+        2,
+        191,
+        0
+      ],
+      "index": 64
+    },
+    {
+      "id": "K80",
+      "label": "RShift",
+      "ui_rectangle": [
+        498,
+        190,
+        552,
+        220
+      ],
+      "raw_fields": [
+        2,
+        161,
+        0
+      ],
+      "index": 82
+    },
+    {
+      "id": "K81",
+      "label": "Up",
+      "ui_rectangle": [
+        571,
+        195,
+        598,
+        225
+      ],
+      "raw_fields": [
+        2,
+        38,
+        0
+      ],
+      "index": 88
+    },
+    {
+      "id": "K82",
+      "label": "LCtrl",
+      "ui_rectangle": [
+        37,
+        227,
+        73,
+        257
+      ],
+      "raw_fields": [
+        2,
+        162,
+        0
+      ],
+      "index": 5
+    },
+    {
+      "id": "K83",
+      "label": "LWin",
+      "ui_rectangle": [
+        84,
+        228,
+        120,
+        258
+      ],
+      "raw_fields": [
+        2,
+        91,
+        0
+      ],
+      "index": 11
+    },
+    {
+      "id": "K84",
+      "label": "LAlt",
+      "ui_rectangle": [
+        131,
+        228,
+        167,
+        258
+      ],
+      "raw_fields": [
+        2,
+        164,
+        0
+      ],
+      "index": 17
+    },
+    {
+      "id": "K85",
+      "label": "Space",
+      "ui_rectangle": [
+        177,
+        227,
+        402,
+        257
+      ],
+      "raw_fields": [
+        2,
+        32,
+        0
+      ],
+      "index": 35
+    },
+    {
+      "id": "K86",
+      "label": "RAlt",
+      "ui_rectangle": [
+        413,
+        227,
+        440,
+        257
+      ],
+      "raw_fields": [
+        2,
+        165,
+        0
+      ],
+      "index": 53
+    },
+    {
+      "id": "K87",
+      "label": "FN",
+      "ui_rectangle": [
+        451,
+        227,
+        478,
+        257
+      ],
+      "raw_fields": [
+        2,
+        250,
+        0
+      ],
+      "index": 59
+    },
+    {
+      "id": "K88",
+      "label": "RCtrl",
+      "ui_rectangle": [
+        488,
+        227,
+        515,
+        257
+      ],
+      "raw_fields": [
+        2,
+        163,
+        0
+      ],
+      "index": 65
+    },
+    {
+      "id": "K89",
+      "label": "Left",
+      "ui_rectangle": [
+        533,
+        233,
+        560,
+        263
+      ],
+      "raw_fields": [
+        2,
+        37,
+        0
+      ],
+      "index": 83
+    },
+    {
+      "id": "K90",
+      "label": "Down",
+      "ui_rectangle": [
+        571,
+        233,
+        598,
+        263
+      ],
+      "raw_fields": [
+        2,
+        40,
+        0
+      ],
+      "index": 89
+    },
+    {
+      "id": "K91",
+      "label": "Right",
+      "ui_rectangle": [
+        609,
+        233,
+        636,
+        263
+      ],
+      "raw_fields": [
+        2,
+        39,
+        0
+      ],
+      "index": 95
+    },
+    {
+      "id": "K92",
+      "label": "Num3",
+      "ui_rectangle": [
+        692,
+        190,
+        719,
+        220
+      ],
+      "raw_fields": [
+        2,
+        99,
+        0
+      ],
+      "index": 106
+    },
+    {
+      "id": "K93",
+      "label": "Num .",
+      "ui_rectangle": [
+        692,
+        228,
+        719,
+        258
+      ],
+      "raw_fields": [
+        2,
+        110,
+        0
+      ],
+      "index": 107
+    },
+    {
+      "id": "K94",
+      "label": "Num0",
+      "ui_rectangle": [
+        655,
+        228,
+        682,
+        258
+      ],
+      "raw_fields": [
+        2,
+        96,
+        0
+      ],
+      "index": 101
+    }
+  ],
+  "observations": {
+    "wired": {
+      "name": "BY Tech Gaming Keyboard",
+      "bcdDevice": "1006"
+    },
+    "receiver": {
+      "name": "CX 2.4G Wireless Receiver",
+      "bcdDevice": "0102"
+    }
+  },
+  "wired_interfaces": [
+    {
+      "role": "keyboard",
+      "descriptor_sha256": "a793c0d945b1047f33e64d404208e5e69fbe5494dc438fc22552d91af3fa396c",
+      "descriptor_hex": "05010906a101050719e029e71500250195087501810295017508810395067508150026ff00050719002aff0081002501950575010508190129059102950175039103c0",
+      "vendor_reports": []
+    },
+    {
+      "role": "vendor",
+      "descriptor_sha256": "3244325f728b9a59a78b6aa12eadd4d9069f3e15e7dd817ea2de3a10fb8c6c6f",
+      "descriptor_hex": "0601000980a10185011981298315002501950375018102950175058101c0050c0901a101850219002aff02150026ff7f950175108100c00600ff0901a1018503150026ff00092f750895038102c005010906a101850405071904297015002501750195788102c00600ff0901a1018505150026ff001901290275089505b102c00600ff0901a1018506150026ff00190129027508960702b102c005010902a10185070901a1000509150025011901290575019505810295038101050116008026ff7f093009317510950281061581257f0938750895018106050c0a380295018106c0c0",
+      "vendor_reports": [
+        {
+          "report_id": "0x3",
+          "type": "input",
+          "payload_bytes": 3
+        },
+        {
+          "report_id": "0x5",
+          "type": "feature",
+          "payload_bytes": 5
+        },
+        {
+          "report_id": "0x6",
+          "type": "feature",
+          "payload_bytes": 519
+        }
+      ]
+    }
+  ]
+}

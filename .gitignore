@@ -1,0 +1,46 @@
+# Generated Python files and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.pyz
+
+# Settings snapshots and local device captures
+*.json
+!/k664/profile.json
+*.bin
+*.pcap
+*.pcapng
+*.log
+*.png
+!/docs/dashboard.png
+/snapshots/
+/captures/
+/private/
+/work/
+/outputs/
+
+# Keep installers, extracted vendor binaries and archives out of source
+*.exe
+*.dll
+*.msi
+*.zip
+*.7z
+*.tar*
+*.gz
+
+# Local tools
+.env
+.env.*
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
